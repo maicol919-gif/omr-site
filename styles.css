@@ -1558,3 +1558,18 @@ background-size:cover;background-position:center;padding:110px 5%;
   max-width: 680px;
   margin: 0 auto 25px auto;
 }
+/* OMR: propuesta de portada sobria */
+.hero-inner { grid-template-columns: minmax(0, 1fr); }
+.hero-left { max-width: 760px; }
+.hero-ctas { margin-bottom: 22px; }
+.hero-profile { display: inline-flex; gap: 14px; align-items: center; text-decoration: none; color: var(--white); line-height: 1.3; }
+.hero-portrait { display: grid; place-items: center; width: 56px; height: 56px; flex: 0 0 56px; overflow: hidden; border-radius: 9px; background: var(--navy-muted); color: var(--gold-light); font-weight: 600; }
+.hero-portrait img { width: 100%; height: 100%; object-fit: cover; object-position: center; display: block; }
+.hero-profile strong { display: block; font-family: var(--font-display); color: var(--white); font-size: 23px; }
+.hero-profile small { display: block; color: #d5dfe8; font-size: 14px; margin-top: 2px; }
+@media (max-width: 600px) {
+  .hero { padding: 38px 6% 34px; }
+  .hero h1 { font-size: clamp(32px, 8.5vw, 42px); max-width: 15ch; margin-bottom: 14px; }
+  .hero-sub { font-size: 16px; line-height: 1.55; margin-bottom: 22px; }
+  .hero-ctas .btn-gold { width: 100%; justify-content: center; text-align: center; min-height: 48px; }
+}
