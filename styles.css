@@ -1573,3 +1573,16 @@ background-size:cover;background-position:center;padding:110px 5%;
   .hero-sub { font-size: 16px; line-height: 1.55; margin-bottom: 22px; }
   .hero-ctas .btn-gold { width: 100%; justify-content: center; text-align: center; min-height: 48px; }
 }
+
+/* Foto principal en portada (2026-12-20) */
+@media (min-width: 901px) {
+  .hero-inner { grid-template-columns: minmax(0, 1fr) 340px; gap: 48px; }
+}
+.hero-photo { margin: 0; }
+.hero-photo img { display: block; width: 100%; height: auto; aspect-ratio: 760 / 996; object-fit: cover; border-radius: 14px; border: 1px solid rgba(201,168,76,.45); box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+.hero-photo figcaption { margin-top: 12px; color: var(--white); line-height: 1.35; }
+.hero-photo figcaption strong { display: block; font-family: var(--font-display); font-size: 19px; }
+.hero-photo figcaption span { display: block; color: #d5dfe8; font-size: 14px; margin-top: 2px; }
+@media (max-width: 900px) {
+  .hero-photo { max-width: 340px; margin-top: 30px; }
+}
