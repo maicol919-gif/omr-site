@@ -1587,3 +1587,8 @@ background-size:cover;background-position:center;padding:110px 5%;
 @media (max-width: 900px) {
   .hero-photo { max-width: 340px; margin-top: 30px; }
 }
+
+.related-guides{margin:2.5rem 0;padding:1.25rem 1.5rem;background:#f7f5f0;border:1px solid #e8e4dc;border-radius:12px}
+.related-guides h2{margin-top:0}
+.related-guides ul{margin:0;padding-left:1.25rem}
+.related-guides li{margin:.45rem 0}
