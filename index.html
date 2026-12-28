@@ -1,8 +1,12 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
-
 <head>
-  <!-- Google tag (gtag.js) -->
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="color-scheme" content="light" />
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<title>Abogado Derecho de Familia Colombia para Colombianos en España | Dr. Omar Martínez</title>
+<!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-GMC2RYYY7G"></script>
   <script>
     window.dataLayer = window.dataLayer || [];
@@ -13,17 +17,9 @@
     gtag('config', 'G-GMC2RYYY7G', { allow_google_signals: false, allow_ad_personalization_signals: false });
     document.addEventListener('click', function (e) { var a = e.target.closest && e.target.closest('a[href*="wa.me"]'); if (a) gtag('event', 'contacto_whatsapp', { metodo: 'boton', pagina: window.location.pathname, boton: a.className || 'enlace' }); });
   </script>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <link rel="icon" href="/favicon.ico" sizes="48x48">
-  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="icon" href="/favicon-48x48.png" type="image/png" sizes="48x48">
-  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-
   <!-- ===== SEO PRIMARY ===== -->
-  <title>Abogado Derecho de Familia Colombia para Colombianos en España | Dr. Omar Martínez</title>
-  <meta name="description"
-    content="Abogado especialista en derecho de familia colombiano. Divorcios, custodia, sucesiones y liquidación de bienes para colombianos en España. Representación en toda Colombia y consultas por WhatsApp.">
+  
+  
   <meta name="keywords"
     content="abogado familia Colombia España, divorcio Colombia desde España, abogado colombiano España, custodia hijos Colombia, sucesión herencia Colombia, liquidación sociedad conyugal Colombia, divorcio por poder Colombia, trámites legales Colombia exterior">
   <link rel="canonical" href="https://omrjuridico.com/">
@@ -112,310 +108,737 @@
   </script>
 
   <!-- ===== FONTS ===== -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap"
-    rel="stylesheet">
+  <meta name="description" content="Tu asunto en Colombia, resuelto desde España. Divorcios, custodia y herencias con representación en toda Colombia, sin viajar." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Archivo:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root{
+    --navy:#0a1730;
+    --navy-2:#0e2145;
+    --navy-3:#132c59;
+    --gold:#c6a15b;
+    --gold-2:#e0c084;
+    --cream:#f7f1e3;
+    --cream-2:#efe5d0;
+    --ink:#16233f;
+    --muted:#5b6579;
+    --wa:#1faa55;
+    --wa-dark:#178a44;
+    --serif:"Marcellus", Georgia, serif;
+    --sans:"Archivo", system-ui, -apple-system, sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:var(--sans);
+    background:var(--cream);
+    color:var(--ink);
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+    padding-bottom:max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px));
+  }
+  img{display:block;max-width:100%}
+  a{text-decoration:none;color:inherit}
+  button{font-family:inherit;cursor:pointer}
 
-  <link rel="stylesheet" href="styles.css">
-  <meta property="og:image" content="https://omrjuridico.com/og-image.png">
-  <meta property="og:image:width" content="1200">
-  <meta property="og:image:height" content="630">
-  <meta name="twitter:card" content="summary_large_image">
-</head>
+  /* ---------- Reveal on scroll ---------- */
+  .reveal{transition:opacity .65s cubic-bezier(.22,.61,.21,1),transform .65s cubic-bezier(.22,.61,.21,1)}
+  .reveal.pre{opacity:0;transform:translateY(26px)}
+  .reveal.in{opacity:1;transform:none}
+  .reveal.d1{transition-delay:.07s}.reveal.d2{transition-delay:.14s}.reveal.d3{transition-delay:.21s}
 
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    min-height:100svh;
+    background:var(--navy);
+    color:var(--cream);
+    overflow:hidden;
+    display:flex;
+    flex-direction:column;
+  }
+  .hero-photo{
+    position:absolute;inset:0;
+    overflow:hidden;
+  }
+  .hero-photo img{
+    width:100%;height:112%;
+    object-fit:cover;
+    object-position:center 18%;
+    will-change:transform;
+  }
+  .hero-photo::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg, rgba(10,23,48,.55) 0%, rgba(10,23,48,.05) 32%, rgba(10,23,48,.25) 55%, rgba(10,23,48,.94) 82%, var(--navy) 100%),
+      linear-gradient(90deg, rgba(10,23,48,.55) 0%, rgba(10,23,48,0) 55%);
+  }
+  .hero-top{
+    position:relative;z-index:3;
+    display:flex;align-items:center;justify-content:space-between;gap:12px;
+    padding:22px 22px 0;
+  }
+  .brand{display:flex;align-items:baseline;gap:10px}
+  .brand .omr{font-family:var(--serif);font-size:26px;letter-spacing:.14em;color:var(--cream)}
+  .brand .jur{font-size:11px;font-weight:600;letter-spacing:.32em;text-transform:uppercase;color:var(--gold-2)}
+  .test-badge{
+    font-size:10.5px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;
+    color:var(--navy);background:var(--gold-2);
+    padding:6px 11px;border-radius:999px;white-space:nowrap;
+  }
+  .hero-content{
+    position:relative;z-index:3;
+    margin-top:auto;
+    padding:0 22px 112px;
+    max-width:640px;
+  }
+  .route{width:min(320px,80%);margin-bottom:20px}
+  .route svg{width:100%;height:auto;overflow:visible}
+  .route .arc{
+    fill:none;stroke:var(--gold);stroke-width:1.6;stroke-dasharray:4 5;
+    stroke-dashoffset:220;animation:drawArc 2.2s .5s cubic-bezier(.4,0,.2,1) forwards;
+  }
+  @keyframes drawArc{to{stroke-dashoffset:0}}
+  .route .dot{fill:var(--gold-2)}
+  .route text{font-family:var(--sans);font-size:10.5px;font-weight:700;letter-spacing:.22em;fill:var(--cream)}
+  .route .plane{fill:var(--gold-2);opacity:0;animation:fadeIn .6s 2.4s forwards}
+  @keyframes fadeIn{to{opacity:1}}
+
+  h1{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(42px,11.5vw,84px);
+    line-height:1.04;letter-spacing:.005em;
+    text-wrap:balance;
+  }
+  h1 .w{display:inline-block;opacity:0;transform:translateY(.55em) rotate(1.5deg);animation:wordIn .9s cubic-bezier(.22,.61,.21,1) forwards}
+  @keyframes wordIn{to{opacity:1;transform:none}}
+  h1 .accent{color:var(--gold-2)}
+  .hero-sub{
+    margin-top:20px;font-size:17px;line-height:1.55;color:rgba(247,241,227,.88);
+    max-width:34em;
+    opacity:0;animation:fadeUp .9s .85s cubic-bezier(.22,.61,.21,1) forwards;
+  }
+  .hero-sub strong{color:var(--cream);font-weight:600}
+  @keyframes fadeUp{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .hero-cta{
+    margin-top:28px;display:flex;flex-wrap:wrap;align-items:center;gap:16px;
+    opacity:0;animation:fadeUp .9s 1s cubic-bezier(.22,.61,.21,1) forwards;
+  }
+  .btn-wa{
+    display:inline-flex;align-items:center;gap:11px;
+    background:var(--wa);color:#fff;
+    font-size:16.5px;font-weight:700;
+    padding:17px 28px;border-radius:999px;
+    box-shadow:0 14px 34px rgba(31,170,85,.35);
+    transition:transform .25s ease, background .25s ease, box-shadow .25s ease;
+    min-height:56px;
+  }
+  .btn-wa:hover{background:var(--wa-dark);transform:translateY(-2px);box-shadow:0 18px 40px rgba(31,170,85,.45)}
+  .btn-wa:active{transform:translateY(0) scale(.98)}
+  .btn-wa svg{width:23px;height:23px;fill:#fff;flex:none}
+  .hero-note{font-size:13.5px;color:rgba(247,241,227,.75);line-height:1.45;max-width:20em}
+  .scroll-hint{
+    position:absolute;z-index:3;right:22px;bottom:40px;
+    display:none;flex-direction:column;align-items:center;gap:10px;
+    color:rgba(247,241,227,.65);font-size:10px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;
+    writing-mode:vertical-rl;
+  }
+  .scroll-hint::after{content:"";width:1px;height:52px;background:linear-gradient(180deg,var(--gold),transparent);animation:hintPulse 2.2s ease-in-out infinite}
+  @keyframes hintPulse{0%,100%{opacity:.35}50%{opacity:1}}
+
+  /* ---------- Sections shared ---------- */
+  section{padding:84px 22px}
+  .wrap{max-width:1080px;margin:0 auto}
+  .kicker{
+    display:flex;align-items:center;gap:14px;
+    font-size:11.5px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);
+    margin-bottom:18px;
+  }
+  .kicker::after{content:"";height:1px;flex:0 0 44px;background:var(--gold)}
+  h2{
+    font-family:var(--serif);font-weight:400;
+    font-size:clamp(32px,7.5vw,52px);line-height:1.12;text-wrap:balance;
+  }
+  .lead{margin-top:16px;font-size:16.5px;line-height:1.65;color:var(--muted);max-width:38em}
+
+  /* ---------- Journey ---------- */
+  .journey{background:var(--cream)}
+  .steps{position:relative;margin-top:56px;padding-left:56px}
+  .steps .track{
+    position:absolute;left:19px;top:8px;bottom:8px;width:2px;
+    background:rgba(198,161,91,.25);border-radius:2px;
+  }
+  .steps .progress{
+    position:absolute;left:19px;top:8px;width:2px;height:0;
+    background:linear-gradient(180deg,var(--gold-2),var(--gold));
+    border-radius:2px;
+    box-shadow:0 0 12px rgba(198,161,91,.55);
+  }
+  .step{position:relative;padding:0 0 44px}
+  .step:last-child{padding-bottom:4px}
+  .step .node{
+    position:absolute;left:-56px;top:-2px;
+    width:40px;height:40px;border-radius:50%;
+    background:var(--cream);border:2px solid rgba(198,161,91,.45);
+    display:flex;align-items:center;justify-content:center;
+    font-family:var(--serif);font-size:15px;color:var(--muted);
+    transition:all .5s ease;z-index:2;
+  }
+  .step.active .node{
+    background:var(--navy);border-color:var(--gold);color:var(--gold-2);
+    box-shadow:0 0 0 6px rgba(198,161,91,.18);
+  }
+  .step h3{font-family:var(--serif);font-weight:400;font-size:24px;line-height:1.25;color:var(--ink)}
+  .step p{margin-top:8px;font-size:15.5px;line-height:1.65;color:var(--muted);max-width:34em}
+  .step .where{
+    display:inline-block;margin-top:12px;
+    font-size:10.5px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+    color:var(--gold);border:1px solid rgba(198,161,91,.5);
+    padding:5px 10px;border-radius:999px;
+  }
+
+  /* ---------- Selector ---------- */
+  .selector{background:var(--navy);color:var(--cream);position:relative;overflow:hidden}
+  .selector::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(720px 420px at 85% -10%, rgba(198,161,91,.16), transparent 65%),
+               radial-gradient(620px 420px at -10% 110%, rgba(19,44,89,.9), transparent 65%);
+  }
+  .selector .wrap{position:relative}
+  .selector .lead{color:rgba(247,241,227,.72)}
+  .segmented{
+    position:relative;display:grid;grid-template-columns:1fr 1fr;
+    max-width:520px;margin-top:40px;
+    background:rgba(247,241,227,.08);
+    border:1px solid rgba(198,161,91,.35);
+    border-radius:999px;padding:5px;
+  }
+  .segmented .thumb{
+    position:absolute;top:5px;bottom:5px;left:5px;width:calc(50% - 5px);
+    background:linear-gradient(135deg,var(--gold-2),var(--gold));
+    border-radius:999px;
+    transition:transform .45s cubic-bezier(.65,0,.25,1);
+  }
+  .segmented.es .thumb{transform:translateX(100%)}
+  .segmented button{
+    position:relative;z-index:2;border:0;background:transparent;
+    padding:15px 10px;border-radius:999px;min-height:52px;
+    font-size:16px;font-weight:700;letter-spacing:.04em;
+    color:rgba(247,241,227,.75);
+    transition:color .35s ease;
+    display:flex;align-items:center;justify-content:center;gap:9px;
+  }
+  .segmented button[aria-selected="true"]{color:var(--navy)}
+  .segmented .flag{width:22px;height:15px;border-radius:3px;overflow:hidden;flex:none;box-shadow:0 0 0 1px rgba(10,23,48,.25)}
+  .segmented .flag svg{display:block;width:100%;height:100%}
+
+  .cards{
+    display:grid;grid-template-columns:1fr;gap:16px;margin-top:36px;
+  }
+  .card{
+    background:rgba(247,241,227,.045);
+    border:1px solid rgba(198,161,91,.28);
+    border-radius:20px;padding:26px 24px 22px;
+    opacity:0;transform:translateY(26px);
+    transition:opacity .6s ease,transform .6s cubic-bezier(.22,.61,.21,1),border-color .3s ease,background .3s ease;
+  }
+  .card.show{opacity:1;transform:none}
+  .card:hover{border-color:rgba(224,192,132,.75);background:rgba(247,241,227,.08)}
+  .card .num{font-family:var(--serif);font-size:14px;color:var(--gold);letter-spacing:.2em}
+  .card h3{font-family:var(--serif);font-weight:400;font-size:25px;margin-top:10px;line-height:1.2}
+  .card p{margin-top:10px;font-size:15px;line-height:1.65;color:rgba(247,241,227,.74)}
+  .card a{
+    display:inline-flex;align-items:center;gap:8px;margin-top:18px;
+    font-size:14px;font-weight:700;color:var(--gold-2);
+    padding:8px 0;min-height:36px;
+  }
+  .card a svg{width:17px;height:17px;fill:var(--wa)}
+  .card a .arr{transition:transform .25s ease}
+  .card a:hover .arr{transform:translateX(4px)}
+  .honest-note{
+    margin-top:26px;max-width:44em;
+    font-size:14.5px;line-height:1.65;color:rgba(247,241,227,.78);
+    border:1px dashed rgba(198,161,91,.5);border-radius:16px;padding:18px 20px;
+    display:none;
+  }
+  .honest-note.show{display:block;animation:fadeUp .6s ease both}
+  .honest-note strong{color:var(--gold-2)}
+
+  /* ---------- Omar ---------- */
+  .omar{background:var(--cream)}
+  .omar-grid{display:grid;grid-template-columns:1fr;gap:44px;align-items:center}
+  .omar-photo{position:relative;max-width:460px}
+  .omar-photo::before{
+    content:"";position:absolute;inset:0;
+    transform:translate(16px,16px);
+    border:1.5px solid var(--gold);border-radius:24px;
+  }
+  .omar-photo .frame{
+    position:relative;border-radius:24px;overflow:hidden;
+    aspect-ratio:4/5;background:var(--navy-2);
+  }
+  .omar-photo img{
+    width:100%;height:116%;object-fit:cover;object-position:center 22%;
+    will-change:transform;
+  }
+  .omar-photo figcaption{
+    position:absolute;left:16px;bottom:16px;z-index:2;
+    background:rgba(10,23,48,.82);backdrop-filter:blur(6px);
+    color:var(--cream);border-radius:14px;padding:12px 16px;
+  }
+  .omar-photo figcaption .name{font-family:var(--serif);font-size:18px;letter-spacing:.02em}
+  .omar-photo figcaption .role{font-size:12px;color:var(--gold-2);letter-spacing:.14em;text-transform:uppercase;font-weight:700;margin-top:3px}
+  .slogan{
+    font-family:var(--serif);font-size:clamp(26px,6vw,36px);line-height:1.3;
+    color:var(--navy);margin-top:26px;text-wrap:balance;
+  }
+  .slogan em{color:var(--gold);font-style:normal}
+  .counters{
+    display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px;
+    border-top:1px solid rgba(198,161,91,.45);padding-top:30px;
+  }
+  .counter .value{
+    font-family:var(--serif);font-size:clamp(38px,9vw,56px);line-height:1;color:var(--navy);
+  }
+  .counter .value .plus{color:var(--gold)}
+  .counter .label{margin-top:8px;font-size:12.5px;font-weight:600;letter-spacing:.06em;color:var(--muted);line-height:1.45}
+
+  /* ---------- Closing ---------- */
+  .closing{
+    background:var(--navy);color:var(--cream);text-align:center;
+    position:relative;overflow:hidden;
+    padding:96px 22px 110px;
+  }
+  .closing::before{
+    content:"";position:absolute;inset:0;pointer-events:none;
+    background:radial-gradient(680px 380px at 50% 0%, rgba(198,161,91,.18), transparent 65%);
+  }
+  .closing .wrap{position:relative}
+  .closing h2{max-width:16em;margin:0 auto}
+  .closing h2 .accent{color:var(--gold-2)}
+  .closing p{margin:20px auto 0;max-width:34em;font-size:16.5px;line-height:1.65;color:rgba(247,241,227,.78)}
+  .closing .btn-wa{margin-top:36px;font-size:18px;padding:20px 36px}
+  .closing .micro{margin-top:18px;font-size:13px;color:rgba(247,241,227,.6)}
+
+  footer{
+    background:var(--navy);color:rgba(247,241,227,.55);
+    border-top:1px solid rgba(198,161,91,.25);
+    padding:26px 22px calc(96px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    font-size:13px;line-height:1.7;text-align:center;
+  }
+  footer .fbrand{font-family:var(--serif);letter-spacing:.14em;color:var(--cream);font-size:15px}
+  footer a{color:var(--gold-2);font-weight:600;padding:6px 2px}
+
+  /* ---------- Sticky WhatsApp ---------- */
+  .sticky-wa{
+    position:fixed;z-index:50;
+    right:16px;
+    bottom:calc(16px + max(env(safe-area-inset-bottom,0px), var(--bottom-padding,0px)));
+    display:inline-flex;align-items:center;gap:10px;
+    background:var(--wa);color:#fff;font-weight:700;font-size:15px;
+    padding:15px 22px;border-radius:999px;min-height:54px;
+    box-shadow:0 16px 38px rgba(10,23,48,.4);
+    animation:stickyIn .7s .9s cubic-bezier(.22,.61,.21,1) both;
+    transition:background .25s ease;
+  }
+  @keyframes stickyIn{from{transform:translateY(90px)}to{transform:none}}
+  .sticky-wa:hover{background:var(--wa-dark)}
+  .sticky-wa svg{width:22px;height:22px;fill:#fff}
+  .sticky-wa .pulse{
+    position:absolute;inset:0;border-radius:999px;
+    box-shadow:0 0 0 0 rgba(31,170,85,.5);
+    animation:pulse 2.6s ease-out infinite;pointer-events:none;
+  }
+  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(31,170,85,.45)}70%{box-shadow:0 0 0 16px rgba(31,170,85,0)}100%{box-shadow:0 0 0 0 rgba(31,170,85,0)}}
+
+  /* ---------- Desktop ---------- */
+  @media (min-width:860px){
+    section{padding:110px 40px}
+    .hero-top{padding:30px 48px 0}
+    .hero-photo{left:auto;width:47%}
+    .hero-photo img{object-position:center 15%}
+    .hero-photo::after{
+      background:
+        linear-gradient(90deg, var(--navy) 0%, rgba(10,23,48,.35) 22%, rgba(10,23,48,0) 55%),
+        linear-gradient(180deg, rgba(10,23,48,.35) 0%, rgba(10,23,48,0) 30%, rgba(10,23,48,.45) 100%);
+    }
+    .hero-content{padding:0 48px 72px;max-width:720px}
+    .scroll-hint{display:flex;bottom:118px}
+    .steps{padding-left:0;max-width:860px;margin-left:auto;margin-right:auto}
+    .steps .track,.steps .progress{left:50%;margin-left:-1px}
+    .step{width:50%;padding:0 56px 56px 0;text-align:right}
+    .step:nth-child(even){margin-left:50%;padding:0 0 56px 56px;text-align:left}
+    .step .node{left:auto;right:-20px}
+    .step:nth-child(even) .node{right:auto;left:-20px}
+    .step p{margin-left:auto}
+    .step:nth-child(even) p{margin-left:0}
+    .cards{grid-template-columns:1fr 1fr;gap:20px}
+    .omar-grid{grid-template-columns:460px 1fr;gap:72px}
+    .sticky-wa{right:28px}
+  }
+
+  @media (prefers-reduced-motion:reduce){
+    html{scroll-behavior:auto}
+    *,*::before,*::after{animation-duration:.001s !important;animation-delay:0s !important;transition-duration:.001s !important}
+    .reveal.pre,.card{opacity:1;transform:none}
+    h1 .w,.hero-sub,.hero-cta{opacity:1;transform:none}
+    .route .arc{stroke-dashoffset:0}
+    .route .plane{opacity:1}
+  }
+</style>
+<meta property="og:image" content="https://omrjuridico.com/og-image.png"><meta name="twitter:card" content="summary_large_image"><script src="/cookies.js" defer></script></head>
 <body>
 
-  <!-- ========= TOP BAR ========= -->
-  <div class="topbar" role="banner">
-    <div class="topbar-inner">
-      <span>📍 Colombia &nbsp;|&nbsp; Atención para colombianos en España y el exterior</span>
-      <a href="https://wa.me/573194205304?text=Hola%2C+quiero+una+consulta+inicial" target="_blank"
-        rel="noopener" class="topbar-wa">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor">
-          <path
-            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-        </svg>
-        +57 319 420 5304
+<!-- ============ HERO ============ -->
+<header class="hero" id="inicio">
+  <div class="hero-photo" aria-hidden="true">
+    <img id="heroImg" src="/retrato-omar-principal.webp" alt="" fetchpriority="high" />
+  </div>
+
+  <div class="hero-top">
+    <div class="brand"><span class="omr">OMR</span><span class="jur">Jurídico</span></div>
+    <span class="test-badge">Página de prueba</span>
+  </div>
+
+  <div class="hero-content">
+    <div class="route" aria-hidden="true">
+      <svg viewBox="0 0 320 74" role="presentation">
+        <path class="arc" d="M14 58 Q 160 -34 306 58" />
+        <circle class="dot" cx="14" cy="58" r="4" />
+        <circle class="dot" cx="306" cy="58" r="4" />
+        <path class="plane" d="M160 2 l7 12 l-7 -3.4 l-7 3.4 z" transform="rotate(90 160 8)" />
+        <text x="14" y="74">COLOMBIA</text>
+        <text x="306" y="74" text-anchor="end">ESPAÑA</text>
+      </svg>
+    </div>
+
+    <h1 id="heroTitle">Tu asunto en <span class="accent">Colombia,</span> resuelto desde <span class="accent">España</span></h1>
+
+    <p class="hero-sub"><strong>Divorcios, custodia y herencias</strong> con representación legal en toda Colombia. Tú sigues tu vida en España; Omar actúa por ti allá. <strong>Sin viajar.</strong></p>
+
+    <div class="hero-cta">
+      <a class="btn-wa" href="https://wa.me/573194205304?text=Hola%2C%20quiero%20una%20consulta%20inicial%20gratuita%20sobre%20mi%20asunto%20en%20Colombia." target="_blank" rel="noopener">
+        <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4 29l7.3-2.3c1.5.8 3.1 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2 1 1-3.1-.2-.3c-.9-1.4-1.3-3-1.3-4.6C7.7 11.6 11.4 8 16 8s8.3 3.6 8.3 8.1-3.7 8.7-8.3 8.7zm4.6-6.3c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.2.2-.3.2-.6.1-2.5-1.2-4.1-2.6-5.5-4.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.9 4.3 5.2 5.7 1.9 1.2 2.7 1.3 3.6 1.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+        Consulta inicial gratuita
       </a>
+      <span class="hero-note">Escríbenos por WhatsApp y cuéntanos tu caso. Sin compromiso.</span>
     </div>
   </div>
 
-  <!-- ========= NAV ========= -->
-  <nav class="nav" id="nav" role="navigation" aria-label="Navegación principal">
-    <div class="nav-inner">
-      <a href="#inicio" class="logo" aria-label="Inicio">
-        <span class="logo-mark">⚖</span>
-        <span class="logo-text">
-          Dr. Omar Martínez<em>Abogado · Familia · Colombia</em>
-        </span>
-      </a>
-      <button class="hamburger" id="hamburger" aria-label="Abrir menú" aria-expanded="false">
-        <span></span><span></span><span></span>
+  <div class="scroll-hint" aria-hidden="true">El puente</div>
+</header>
+
+<!-- ============ RECORRIDO ============ -->
+<section class="journey" id="recorrido">
+  <div class="wrap">
+    <p class="kicker reveal">El recorrido</p>
+    <h2 class="reveal d1">El puente, paso a paso</h2>
+    <p class="lead reveal d2">De tu móvil en España a los juzgados de Colombia. Así se resuelve tu asunto sin que tomes un avión.</p>
+
+    <div class="steps" id="steps">
+      <div class="track"></div>
+      <div class="progress" id="stepsProgress"></div>
+
+      <article class="step">
+        <span class="node">1</span>
+        <h3>Escribes por WhatsApp</h3>
+        <p>Nos cuentas tu caso en un mensaje, estés donde estés en España. Sin citas presenciales ni desplazamientos.</p>
+        <span class="where">Desde España</span>
+      </article>
+
+      <article class="step">
+        <span class="node">2</span>
+        <h3>Consulta inicial gratuita</h3>
+        <p>Omar estudia tu asunto y te dice con claridad qué se puede hacer, qué documentos necesitas y cuánto costaría.</p>
+        <span class="where">Sin compromiso</span>
+      </article>
+
+      <article class="step">
+        <span class="node">3</span>
+        <h3>Poder notarial en España</h3>
+        <p>Firmas un poder ante notario en España para que Omar te represente legalmente en Colombia.</p>
+        <span class="where">En tu ciudad</span>
+      </article>
+
+      <article class="step">
+        <span class="node">4</span>
+        <h3>Omar actúa en Colombia</h3>
+        <p>Con tu poder, Omar lleva tu proceso ante los juzgados colombianos y te mantiene informado en cada avance.</p>
+        <span class="where">En Colombia</span>
+      </article>
+
+      <article class="step">
+        <span class="node">5</span>
+        <h3>Resuelto sin viajar</h3>
+        <p>Tu asunto queda cerrado y recibes la documentación final. Tú nunca saliste de España.</p>
+        <span class="where">0 viajes</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SELECTOR ============ -->
+<section class="selector" id="tramites">
+  <div class="wrap">
+    <p class="kicker reveal">Tu trámite</p>
+    <h2 class="reveal d1">¿Tu trámite es en Colombia o en España?</h2>
+    <p class="lead reveal d2">Toca tu caso y mira cómo te ayudamos en cada lado del puente.</p>
+
+    <div class="segmented reveal d2" id="segmented" role="tablist" aria-label="Elige el país de tu trámite">
+      <span class="thumb" aria-hidden="true"></span>
+      <button type="button" role="tab" id="tab-co" aria-selected="true" data-country="co">
+        <span class="flag" aria-hidden="true"><svg viewBox="0 0 22 15"><rect width="22" height="7.5" fill="#f7c948"/><rect y="7.5" width="22" height="3.75" fill="#1d4e9e"/><rect y="11.25" width="22" height="3.75" fill="#c0392b"/></svg></span>
+        Colombia
       </button>
-      <ul class="nav-links" id="nav-links" role="list">
-        <li><a href="#servicios">Servicios</a></li>
-        <li><a href="#proceso">Cómo funciona</a></li>
-        <li><a href="blog/">Blog</a></li>
-            <li><a href="#contacto" class="nav-cta">Consulta inicial</a></li>
-      </ul>
+      <button type="button" role="tab" id="tab-es" aria-selected="false" data-country="es">
+        <span class="flag" aria-hidden="true"><svg viewBox="0 0 22 15"><rect width="22" height="15" fill="#c60b1e"/><rect y="3.75" width="22" height="7.5" fill="#ffc400"/></svg></span>
+        España
+      </button>
     </div>
-  </nav>
 
-  <!-- ========= HERO ========= -->
-  <section class="hero" id="inicio" aria-labelledby="hero-h1">
-    <div class="hero-bg-lines" aria-hidden="true"></div>
-    <div class="hero-inner">
-      <div class="hero-left">
-        <p class="eyebrow">Representación en toda Colombia</p>
-        <h1 id="hero-h1">Abogado de familia en Colombia para colombianos en España</h1>
-        <p class="hero-sub">Divorcios, herencias, custodia y liquidación de bienes. Le explico qué puede gestionar a distancia.</p>
-        <div class="hero-ctas">
-          <a href="https://wa.me/573194205304?text=Hola%2C+quisiera+consultar+sobre+un+asunto+de+familia+en+Colombia"
-             target="_blank" rel="noopener" class="btn-gold">Consulta inicial gratuita por WhatsApp</a>
-        </div>
-        <a class="hero-profile" href="#bio" aria-label="Conocer al Dr. Omar Martínez">
-          <span class="hero-portrait"><img src="retrato-omar-portada.webp" width="56" height="56" alt="" decoding="async"></span>
-          <span><strong>Dr. Omar Martínez</strong><small>Abogado de familia · Cali</small></span>
-        </a>
+    <div class="cards" id="cards" aria-live="polite"></div>
+
+    <p class="honest-note" id="honestNote">
+      <strong>Con honestidad:</strong> en España te orientamos sobre requisitos, plazos y documentos. Si tu caso necesita un abogado colegiado en España, te lo decimos desde la primera consulta y te derivamos. En Colombia, Omar te representa directamente.
+    </p>
+  </div>
+</section>
+
+<!-- ============ OMAR ============ -->
+<section class="omar" id="bio">
+  <div class="wrap omar-grid">
+    <figure class="omar-photo reveal">
+      <div class="frame">
+        <img id="omarImg" src="/retrato-omar-ventana.webp" alt="Omar Fernando Martínez, abogado de familia, en su despacho con Cali al fondo" loading="lazy" />
       </div>
-      <figure class="hero-photo">
-        <img src="retrato-omar-principal.webp" width="760" height="996" alt="Dr. Omar Fernando Martínez Rentería, abogado de familia en Cali" fetchpriority="high" decoding="async">
-        <figcaption><strong>Dr. Omar Fernando Martínez Rentería</strong><span>Más de 15 años en derecho de familia · Cali, Colombia</span></figcaption>
-      </figure>
-    </div>
-  </section>
+      <figcaption>
+        <div class="name">Omar Fernando Martínez</div>
+        <div class="role">Abogado de familia · Cali</div>
+      </figcaption>
+    </figure>
 
-  <!-- ========= SERVICES ========= -->
-  <section class="services" id="servicios">
-    <div class="section-inner">
-      <p class="eyebrow">Servicios</p>
-      <h2>¿En qué puedo ayudarle?</h2>
-      <p class="section-sub">Represento su caso en toda Colombia. En la primera conversación revisamos si su trámite puede adelantarse a distancia.</p>
-      <div class="services-grid">
+    <div>
+      <p class="kicker reveal">Quién te representa</p>
+      <h2 class="reveal d1">Un abogado con nombre y cara, no un despacho genérico</h2>
+      <p class="lead reveal d2">Omar Fernando Martínez lleva <strong style="color:var(--ink)">más de 15 años</strong> dedicado al derecho de familia en Colombia. Cuando le escribes, hablas con él: él estudia tu caso, él actúa en los juzgados y él te informa de cada avance.</p>
+      <p class="slogan reveal d2">«Soluciones jurídicas <em>entre España y Colombia</em>»</p>
 
-        <article class="service-card fade-up">
-          <div class="service-body">
-            <h3>Divorcios</h3>
-            <p>Divorcio notarial o judicial en Colombia. Revisamos si puede tramitarlo por poder desde España.</p>
-            <a href="https://wa.me/573194205304?text=Necesito+asesor%C3%ADa+para+un+divorcio+en+Colombia+desde+Espa%C3%B1a" class="service-cta">Consultar sobre divorcio →</a>
-          </div>
-        </article>
-
-        <article class="service-card fade-up">
-          <div class="service-body">
-            <h3>Liquidación de Sociedad Conyugal</h3>
-            <p>División formal de bienes compartidos en Colombia. Le explico qué bienes se incluyen y qué opciones tiene.</p>
-            <a href="https://wa.me/573194205304?text=Necesito+liquidar+la+sociedad+conyugal+en+Colombia" class="service-cta">Proteger mis bienes →</a>
-          </div>
-        </article>
-
-        <article class="service-card fade-up">
-          <div class="service-body">
-            <h3>Custodia y Alimentos</h3>
-            <p>Acuerdos de custodia, régimen de visitas y cuota alimentaria tramitados desde el exterior.</p>
-            <a href="https://wa.me/573194205304?text=Necesito+asesor%C3%ADa+sobre+custodia+o+alimentos+en+Colombia" class="service-cta">Consultar sobre custodia →</a>
-          </div>
-        </article>
-
-        <article class="service-card fade-up">
-          <div class="service-body">
-            <h3>Sucesiones y Herencias</h3>
-            <p>Representación de herederos en Colombia. Revisamos si puede tramitar la sucesión por poder.</p>
-            <a href="https://wa.me/573194205304?text=Necesito+tramitar+una+sucesi%C3%B3n+en+Colombia+desde+Espa%C3%B1a" class="service-cta">Consultar sobre herencias →</a>
-          </div>
-        </article>
-
-      </div>
-    </div>
-  </section>
-
-
-  <section class="services" id="extranjeria" style="background:var(--cream);">
-    <div class="section-inner">
-      <p class="eyebrow">Extranjería y nacionalidad en España</p>
-      <h2>¿Su trámite es en España?</h2>
-      <p class="section-sub">Orientación inicial gratuita. Si su caso debe llevarlo un abogado colegiado en España, le derivamos a un colega de confianza.</p>
-      <div class="services-grid">
-        <article class="service-card"><div class="service-body">
-          <h3>Nacionalidad española</h3>
-          <p>Requisitos y plazos para colombianos, también desde Madrid.</p>
-          <a href="nacionalidad-espanola-madrid" class="service-cta">Ver requisitos →</a>
-        </div></article>
-        <article class="service-card"><div class="service-body">
-          <h3>Extranjería en Madrid</h3>
-          <p>Residencia, renovaciones y trámites de extranjería para colombianos.</p>
-          <a href="abogados-extranjeria-madrid" class="service-cta">Ver orientación →</a>
-        </div></article>
-        <article class="service-card"><div class="service-body">
-          <h3>Reagrupación familiar</h3>
-          <p>Cómo traer a su familia a España: requisitos y tiempos.</p>
-          <a href="residencia-reagrupacion-familiar" class="service-cta">Ver requisitos →</a>
-        </div></article>
-        <article class="service-card"><div class="service-body">
-          <h3>Arraigo social y familiar</h3>
-          <p>Cuándo procede cada arraigo y cuánto tarda la resolución.</p>
-          <a href="blog/cuanto-tarda-la-residencia-por-arraigo-social" class="service-cta">Ver guía de arraigo →</a>
-        </div></article>
-      </div>
-      <p class="section-sub" style="margin-top:1.5rem;">Guías completas: <a href="blog/requisitos-nacionalidad-espanola-colombianos">nacionalidad para colombianos</a> · <a href="blog/requisitos-residencia-por-reagrupacion-familiar">reagrupación paso a paso</a> · <a href="blog/requisitos-arraigo-familiar-2026">arraigo familiar 2026</a></p>
-    </div>
-  </section>
-
-<!-- ========= HOW IT WORKS ========= -->
-  <section class="process" id="proceso" aria-labelledby="process-title">
-    <div class="section-inner">
-      <p class="eyebrow">Su proceso, paso a paso</p>
-      <h2 id="process-title">¿Cómo funciona el proceso desde España?</h2>
-      <p class="section-sub">Le explico los pasos y qué documentos necesita. Si procede la representación a distancia, le oriento para otorgar el poder desde España.</p>
-
-      <div class="steps">
-        <div class="step">
-          <div class="step-num" aria-hidden="true">1</div>
-          <div class="step-body">
-            <h3>Consulta inicial gratuita</h3>
-            <p>Me cuenta su caso por WhatsApp o videollamada. Evalúo qué trámite necesita y le explico exactamente el
-              proceso, los tiempos y los costos. La consulta inicial es gratuita y sin compromiso.</p>
-          </div>
+      <div class="counters reveal d3" id="counters">
+        <div class="counter">
+          <div class="value"><span class="plus">+</span><span data-count="15">15</span></div>
+          <div class="label">años en derecho<br />de familia</div>
         </div>
-        <div class="step-connector" aria-hidden="true"></div>
-        <div class="step">
-          <div class="step-num" aria-hidden="true">2</div>
-          <div class="step-body">
-            <h3>Poder notarial en España</h3>
-            <p>Usted firma un poder notarial ante notario español (con apostilla) o ante el Consulado colombiano en
-              España. Yo le indico exactamente qué firmar y dónde.</p>
-          </div>
+        <div class="counter">
+          <div class="value"><span data-count="2">2</span></div>
+          <div class="label">países, un solo<br />puente</div>
         </div>
-        <div class="step-connector" aria-hidden="true"></div>
-        <div class="step">
-          <div class="step-num" aria-hidden="true">3</div>
-          <div class="step-body">
-            <h3>Trámite en Colombia</h3>
-            <p>Con el poder en mano, adelanto todo el proceso legal ante notaría o juzgado en Colombia. Le mantengo
-              informado en cada paso con actualizaciones regulares.</p>
-          </div>
-        </div>
-        <div class="step-connector" aria-hidden="true"></div>
-        <div class="step">
-          <div class="step-num" aria-hidden="true">4</div>
-          <div class="step-body">
-            <h3>Resolución y documentos</h3>
-            <p>Una vez finalizado el proceso, le envío todos los documentos legalizados. Si necesita el exequátur para
-              reconocimiento en España, también lo asesoramos.</p>
-          </div>
+        <div class="counter">
+          <div class="value"><span data-count="0">0</span></div>
+          <div class="label">viajes necesarios<br />para ti</div>
         </div>
       </div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- ========= TRUST / BIO ========= -->
-  <section class="trust" id="bio" aria-labelledby="trust-title">
-    <div class="section-inner trust-grid">
-      <div class="trust-avatar">
-        <img class="trust-photo" src="retrato-omar-ventana.webp" alt="Dr. Omar Fernando Martínez Rentería en Cali" width="859" height="1100" loading="lazy">
-        <div class="trust-badges" role="list" aria-label="Credenciales">
-          <div class="badge" role="listitem">
-            <strong>15+</strong>
-            <span>años ejerciendo</span>
-          </div>
-          <div class="badge" role="listitem">
-            <strong>Colombia</strong>
-            <span>y el exterior</span>
-          </div>
-        </div>
-      </div>
-      <div class="trust-text">
-        <p class="eyebrow">El abogado</p>
-        <h2 id="trust-title">Dr. Omar Fernando Martínez Rentería</h2>
-        <p class="trust-bio">Llevo más de 15 años ejerciendo exclusivamente el derecho de familia en Colombia, con
-          especialización en casos que involucran colombianos residentes en el exterior. Entiendo las particularidades
-          de gestionar asuntos legales a distancia: los tiempos, la documentación necesaria y cómo hacer que el proceso
-          sea lo más ágil y transparente posible para usted.</p>
-        <p class="trust-bio">Mi enfoque es siempre práctico: le explico exactamente qué pasa en cada etapa, sin
-          tecnicismos innecesarios, y mantengo comunicación constante durante todo el proceso.</p>
-        <div class="trust-credentials" role="list" aria-label="Especialidades">
-          <span class="credential" role="listitem">Derecho de Familia</span>
-          <span class="credential" role="listitem">Casos Internacionales</span>
-          <span class="credential" role="listitem">Divorcio por Poder</span>
-          <span class="credential" role="listitem">Sucesiones</span>
-          <span class="credential" role="listitem">Custodia Internacional</span>
-        </div>
-        <a href="https://wa.me/573194205304?text=Hola+Dr.+Mart%C3%ADnez%2C+quiero+una+consulta+inicial"
-          target="_blank" rel="noopener" class="btn-gold">Agendar consulta</a>
-      </div>
-    </div>
-  </section>
+<!-- ============ CIERRE ============ -->
+<section class="closing" id="contacto">
+  <div class="wrap">
+    <h2 class="reveal">Tu asunto no puede esperar <span class="accent">a que viajes</span></h2>
+    <p class="reveal d1">Cuéntanos tu caso hoy mismo. La primera consulta es gratuita y sin compromiso: sales sabiendo qué se puede hacer y cómo.</p>
+    <a class="btn-wa reveal d2" href="https://wa.me/573194205304?text=Hola%2C%20quiero%20una%20consulta%20inicial%20gratuita%20sobre%20mi%20asunto%20en%20Colombia." target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4 29l7.3-2.3c1.5.8 3.1 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2 1 1-3.1-.2-.3c-.9-1.4-1.3-3-1.3-4.6C7.7 11.6 11.4 8 16 8s8.3 3.6 8.3 8.1-3.7 8.7-8.3 8.7zm4.6-6.3c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.2.2-.3.2-.6.1-2.5-1.2-4.1-2.6-5.5-4.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.9 4.3 5.2 5.7 1.9 1.2 2.7 1.3 3.6 1.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+      Consulta inicial gratuita
+    </a>
+    <p class="micro reveal d3">Respuesta por WhatsApp · Representación en toda Colombia</p>
+  </div>
+</section>
 
-  <!-- ========= CONTACT ========= -->
-  <section class="contact-section" id="contacto">
-    <div class="section-inner" style="text-align:center;max-width:600px;margin:0 auto;">
-      <p class="eyebrow">Contacto</p>
-      <h2>Hablemos sobre su caso</h2>
-      <p class="section-sub">La consulta inicial es gratuita. Escríbame por WhatsApp y le respondo personalmente.</p>
-      <a href="https://wa.me/573194205304?text=Hola+Dr.+Omar%2C+quisiera+una+consulta+inicial+sobre+mi+caso+en+Colombia"
-         class="btn-whatsapp"
-         style="display:inline-flex;align-items:center;gap:.6rem;margin-top:2rem;padding:1rem 2rem;background:#25D366;color:#fff;border-radius:4px;font-weight:600;font-size:1.1rem;text-decoration:none;">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
-        Escribir por WhatsApp
-      </a>
-      <p style="margin-top:1rem;color:#888;font-size:.9rem;">+57 319 420 5304</p>
-    </div>
-  </section>
+<footer>
+  <div class="fbrand">OMR JURÍDICO</div>
+  Soluciones jurídicas entre España y Colombia<br />
+  <a href="https://omrjuridico.com" target="_blank" rel="noopener">omrjuridico.com</a> · Página de prueba del concepto «El puente»
+</footer>
 
-<!-- ========= BLOG ========= -->
-  <section class="services" id="faq" style="background:var(--cream);">
-    <div class="section-inner" style="text-align:center;max-width:680px;margin:0 auto;">
-      <p class="eyebrow">Recursos gratuitos</p>
-      <h2>¿Quiere entender su situación antes de consultar?</h2>
-      <p class="section-sub">
-        Guías prácticas sobre divorcios, herencias, custodia y trámites en Colombia —
-        escritas para colombianos que viven fuera y necesitan respuestas claras.
-      </p>
-      <a href="blog/" class="btn-primary" style="display:inline-block;margin-top:1.5rem;">
-        Ver todas las guías →
-      </a>
-    </div>
-  </section>
+<a class="sticky-wa" id="stickyWa" href="https://wa.me/573194205304?text=Hola%2C%20quiero%20una%20consulta%20inicial%20gratuita%20sobre%20mi%20asunto%20en%20Colombia." target="_blank" rel="noopener" aria-label="Consulta inicial gratuita por WhatsApp">
+  <span class="pulse" aria-hidden="true"></span>
+  <svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4 29l7.3-2.3c1.5.8 3.1 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2 1 1-3.1-.2-.3c-.9-1.4-1.3-3-1.3-4.6C7.7 11.6 11.4 8 16 8s8.3 3.6 8.3 8.1-3.7 8.7-8.3 8.7zm4.6-6.3c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.2.2-.3.2-.6.1-2.5-1.2-4.1-2.6-5.5-4.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.9 4.3 5.2 5.7 1.9 1.2 2.7 1.3 3.6 1.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>
+  WhatsApp
+</a>
 
+<script>
+(function(){
+  "use strict";
+  var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  var WA = "https://wa.me/573194205304?text=";
+  var waIcon = '<svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 3C9.4 3 4 8.3 4 14.9c0 2.6.8 5 2.3 7.1L4 29l7.3-2.3c1.5.8 3.1 1.2 4.7 1.2 6.6 0 12-5.3 12-11.9C28 8.3 22.6 3 16 3zm0 21.8c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2 1 1-3.1-.2-.3c-.9-1.4-1.3-3-1.3-4.6C7.7 11.6 11.4 8 16 8s8.3 3.6 8.3 8.1-3.7 8.7-8.3 8.7zm4.6-6.3c-.3-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.3-.7.8-.8 1-.2.2-.3.2-.6.1-2.5-1.2-4.1-2.6-5.5-4.9-.1-.2 0-.4.1-.5l.5-.6c.1-.2.2-.3.1-.5l-.8-1.9c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.9.9-1.1 2.2-.2 3.9 1.1 2.2 2.9 4.3 5.2 5.7 1.9 1.2 2.7 1.3 3.6 1.1.6-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2 0-.1-.2-.2-.5-.3z"/></svg>';
 
-  <!-- ========= FOOTER ========= -->
-  <footer class="footer" role="contentinfo">
-    <div class="section-inner footer-inner">
-      <div class="footer-brand">
-        <span class="logo-mark">⚖</span>
-        <div>
-          <strong>Dr. Omar Fernando Martínez Rentería</strong>
-          <span>Abogado Especialista en Derecho de Familia · Colombia</span>
-        </div>
-      </div>
-      <nav class="footer-links" aria-label="Links del pie de página">
-        <a href="#servicios">Servicios</a>
-        <a href="#proceso">Cómo funciona</a>
-        <a href="#faq">Guías</a>
-        <a href="#contacto">Contacto</a>
-        <a href="https://wa.me/573194205304" target="_blank" rel="noopener">WhatsApp</a>
-        <a href="privacidad.html">Privacidad</a>
-      </nav>
-      <p class="footer-disclaimer">Esta página es únicamente informativa y no constituye asesoría legal. Para una
-        valoración jurídica de su caso específico, contacte directamente al Dr. Martínez. &copy; 2026 Dr. Omar Fernando
-        Martínez Rentería.</p>
-    </div>
-  </footer>
+  /* Hero title: word-by-word entrance (keeps accent spans) */
+  var title = document.getElementById("heroTitle");
+  var delay = 0.15;
+  Array.prototype.slice.call(title.childNodes).forEach(function(node){
+    if (node.nodeType === 3) {
+      var frag = document.createDocumentFragment();
+      node.textContent.split(/(\s+)/).forEach(function(part){
+        if (!part) return;
+        if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(" ")); return; }
+        var s = document.createElement("span");
+        s.className = "w"; s.textContent = part;
+        s.style.animationDelay = delay + "s"; delay += 0.09;
+        frag.appendChild(s);
+      });
+      title.replaceChild(frag, node);
+    } else if (node.nodeType === 1) {
+      node.classList.add("w");
+      node.style.animationDelay = delay + "s"; delay += 0.09;
+    }
+  });
 
-  <!-- ========= FLOATING WA ========= -->
-  <a href="https://wa.me/573194205304?text=Hola%2C+quiero+una+consulta+inicial+sobre+mi+caso+en+Colombia"
-    class="wa-float" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-      <path
-        d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
-    </svg>
-    <span class="wa-tooltip">¿Hablamos?</span>
-  </a>
+  /* Reveal on scroll: content is visible by default; only elements below
+     the fold get the entrance animation, and a position check on
+     scroll/resize reveals them even if the observer misses. */
+  var pendingReveals = [];
+  function revealEl(el){
+    el.classList.remove("pre");
+    el.classList.add("in");
+    var i = pendingReveals.indexOf(el);
+    if (i > -1) pendingReveals.splice(i, 1);
+  }
+  function checkReveals(){
+    var limit = window.innerHeight * 1.06;
+    pendingReveals.slice().forEach(function(el){
+      if (el.getBoundingClientRect().top < limit) revealEl(el);
+    });
+  }
+  var revealIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if (e.isIntersecting) { revealEl(e.target); revealIO.unobserve(e.target); }
+    });
+  }, { threshold: 0.05, rootMargin: "0px 0px 10% 0px" });
+  if (!reduced) {
+    document.querySelectorAll(".reveal").forEach(function(el){
+      if (el.getBoundingClientRect().top > window.innerHeight * 0.94) {
+        el.classList.add("pre");
+        pendingReveals.push(el);
+        revealIO.observe(el);
+      }
+    });
+  }
 
-  <script src="script.js"></script>
-<script src="cookies.js" defer></script>
-</body>
+  /* Selector Colombia / España */
+  var DATA = {
+    co: [
+      { t:"Divorcio", d:"Disolución de tu matrimonio en Colombia con representación legal completa, sin que tengas que viajar.", m:"Hola, quiero información sobre un divorcio en Colombia viviendo en España." },
+      { t:"Custodia y alimentos", d:"Custodia de tus hijos y cuota alimentaria defendidas ante los juzgados colombianos, con seguimiento constante.", m:"Hola, quiero información sobre custodia y alimentos en Colombia viviendo en España." },
+      { t:"Herencias", d:"Sucesiones y reparto de bienes en Colombia, acompañados paso a paso mientras tú estás en España.", m:"Hola, quiero información sobre una herencia en Colombia viviendo en España." },
+      { t:"Sociedad conyugal", d:"Liquidación de los bienes de tu matrimonio en Colombia, con representación legal en todo el país.", m:"Hola, quiero información sobre liquidación de sociedad conyugal en Colombia viviendo en España." }
+    ],
+    es: [
+      { t:"Nacionalidad", d:"Orientación clara sobre requisitos, tiempos y documentos para tu nacionalidad española.", m:"Hola, quiero orientación sobre la nacionalidad española." },
+      { t:"Reagrupación", d:"Orientación para traer a tu familia a España: quién puede venir, qué se necesita y cuánto tarda.", m:"Hola, quiero orientación sobre reagrupación familiar en España." },
+      { t:"Arraigo", d:"Orientación sobre las vías de arraigo y qué necesitas acreditar en cada una.", m:"Hola, quiero orientación sobre el arraigo en España." },
+      { t:"Extranjería", d:"Orientación inicial honesta: si tu caso necesita un abogado colegiado en España, te lo decimos y te derivamos.", m:"Hola, quiero orientación sobre un trámite de extranjería en España." }
+    ]
+  };
+  var cardsEl = document.getElementById("cards");
+  var segmented = document.getElementById("segmented");
+  var honestNote = document.getElementById("honestNote");
+  var current = null;
 
+  function renderCards(country){
+    if (country === current) return;
+    current = country;
+    segmented.classList.toggle("es", country === "es");
+    segmented.querySelectorAll("button").forEach(function(b){
+      b.setAttribute("aria-selected", b.dataset.country === country ? "true" : "false");
+    });
+    honestNote.classList.toggle("show", country === "es");
+    cardsEl.innerHTML = DATA[country].map(function(c, i){
+      return '<article class="card" style="transition-delay:' + (i * 0.09) + 's">' +
+        '<div class="num">0' + (i + 1) + '</div>' +
+        '<h3>' + c.t + '</h3><p>' + c.d + '</p>' +
+        '<a href="' + WA + encodeURIComponent(c.m) + '" target="_blank" rel="noopener">' + waIcon +
+        'Preguntar por WhatsApp <span class="arr" aria-hidden="true">&rarr;</span></a></article>';
+    }).join("");
+    requestAnimationFrame(function(){
+      requestAnimationFrame(function(){
+        cardsEl.querySelectorAll(".card").forEach(function(card){ card.classList.add("show"); });
+      });
+    });
+  }
+  segmented.querySelectorAll("button").forEach(function(b){
+    b.addEventListener("click", function(){ renderCards(b.dataset.country); });
+  });
+  renderCards("co");
+
+  /* Counters */
+  var countersDone = false;
+  function runCounters(){
+    if (countersDone) return; countersDone = true;
+    document.querySelectorAll("[data-count]").forEach(function(el){
+      var target = parseInt(el.dataset.count, 10);
+      if (reduced || target === 0) { el.textContent = target; return; }
+      el.textContent = "0";
+      var start = null, dur = 1400;
+      function tick(ts){
+        if (!start) start = ts;
+        var p = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = Math.round(target * eased);
+        if (p < 1) requestAnimationFrame(tick);
+      }
+      requestAnimationFrame(tick);
+    });
+  }
+  var counterIO = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { runCounters(); counterIO.disconnect(); } });
+  }, { threshold: 0.4 });
+  counterIO.observe(document.getElementById("counters"));
+
+  /* Scroll-driven: journey line, parallax, sticky WhatsApp */
+  var stepsEl = document.getElementById("steps");
+  var progressEl = document.getElementById("stepsProgress");
+  var stepEls = Array.prototype.slice.call(stepsEl.querySelectorAll(".step"));
+  var heroImg = document.getElementById("heroImg");
+  var omarImg = document.getElementById("omarImg");
+  var ticking = false;
+
+  function onScroll(){
+    var vh = window.innerHeight;
+    var y = window.scrollY;
+
+    checkReveals();
+
+    if (!reduced) {
+      /* Light parallax */
+      if (y < vh * 1.2) heroImg.style.transform = "translateY(" + (y * 0.14) + "px)";
+      var r = omarImg.getBoundingClientRect();
+      if (r.bottom > 0 && r.top < vh) {
+        var p = (vh - r.top) / (vh + r.height);
+        omarImg.style.transform = "translateY(" + ((p - 0.5) * -36) + "px)";
+      }
+    }
+
+    /* Golden line drawing through the journey */
+    var sr = stepsEl.getBoundingClientRect();
+    var anchor = vh * 0.62;
+    var total = sr.height - 16;
+    var done = Math.max(0, Math.min(total, anchor - sr.top - 8));
+    progressEl.style.height = done + "px";
+    stepEls.forEach(function(step){
+      var nodeY = step.offsetTop + 18;
+      step.classList.toggle("active", done + 8 >= nodeY);
+    });
+    ticking = false;
+  }
+  function requestScroll(){
+    if (!ticking) { ticking = true; requestAnimationFrame(onScroll); }
+  }
+  window.addEventListener("scroll", requestScroll, { passive: true });
+  window.addEventListener("resize", requestScroll);
+  onScroll();
+})();
+</script>
+<nav style="text-align:center;padding:18px;font-family:Archivo,system-ui,sans-serif;font-size:14px;background:#0a1730;color:#f7f1e3"><a href="/blog/" style="color:#e0c084;margin:0 10px">Guías jurídicas</a><a href="/privacidad.html" style="color:#e0c084;margin:0 10px">Privacidad</a><a href="/#contacto" style="color:#e0c084;margin:0 10px">Contacto</a></nav></body>
 </html>
