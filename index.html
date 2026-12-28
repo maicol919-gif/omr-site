@@ -728,16 +728,16 @@
   /* Selector Colombia / España */
   var DATA = {
     co: [
-      { t:"Divorcio", d:"Disolución de tu matrimonio en Colombia con representación legal completa, sin que tengas que viajar.", m:"Hola, quiero información sobre un divorcio en Colombia viviendo en España." },
-      { t:"Custodia y alimentos", d:"Custodia de tus hijos y cuota alimentaria defendidas ante los juzgados colombianos, con seguimiento constante.", m:"Hola, quiero información sobre custodia y alimentos en Colombia viviendo en España." },
-      { t:"Herencias", d:"Sucesiones y reparto de bienes en Colombia, acompañados paso a paso mientras tú estás en España.", m:"Hola, quiero información sobre una herencia en Colombia viviendo en España." },
-      { t:"Sociedad conyugal", d:"Liquidación de los bienes de tu matrimonio en Colombia, con representación legal en todo el país.", m:"Hola, quiero información sobre liquidación de sociedad conyugal en Colombia viviendo en España." }
+      { t:"Divorcio", u:"/blog/cuanto-cuesta-divorcio-colombia-desde-espana/", d:"Disolución de tu matrimonio en Colombia con representación legal completa, sin que tengas que viajar.", m:"Hola, quiero información sobre un divorcio en Colombia viviendo en España." },
+      { t:"Custodia y alimentos", u:"/blog/cambiar-custodia-colombia-desde-espana.html", d:"Custodia de tus hijos y cuota alimentaria defendidas ante los juzgados colombianos, con seguimiento constante.", m:"Hola, quiero información sobre custodia y alimentos en Colombia viviendo en España." },
+      { t:"Herencias", u:"/blog/herencia-sin-testamento-colombia.html", d:"Sucesiones y reparto de bienes en Colombia, acompañados paso a paso mientras tú estás en España.", m:"Hola, quiero información sobre una herencia en Colombia viviendo en España." },
+      { t:"Sociedad conyugal", u:"/blog/liquidacion-sociedad-conyugal-colombia-desde-espana.html", d:"Liquidación de los bienes de tu matrimonio en Colombia, con representación legal en todo el país.", m:"Hola, quiero información sobre liquidación de sociedad conyugal en Colombia viviendo en España." }
     ],
     es: [
-      { t:"Nacionalidad", d:"Orientación clara sobre requisitos, tiempos y documentos para tu nacionalidad española.", m:"Hola, quiero orientación sobre la nacionalidad española." },
-      { t:"Reagrupación", d:"Orientación para traer a tu familia a España: quién puede venir, qué se necesita y cuánto tarda.", m:"Hola, quiero orientación sobre reagrupación familiar en España." },
-      { t:"Arraigo", d:"Orientación sobre las vías de arraigo y qué necesitas acreditar en cada una.", m:"Hola, quiero orientación sobre el arraigo en España." },
-      { t:"Extranjería", d:"Orientación inicial honesta: si tu caso necesita un abogado colegiado en España, te lo decimos y te derivamos.", m:"Hola, quiero orientación sobre un trámite de extranjería en España." }
+      { t:"Nacionalidad", u:"/nacionalidad-espanola-madrid", d:"Orientación clara sobre requisitos, tiempos y documentos para tu nacionalidad española.", m:"Hola, quiero orientación sobre la nacionalidad española." },
+      { t:"Reagrupación", u:"/residencia-reagrupacion-familiar", d:"Orientación para traer a tu familia a España: quién puede venir, qué se necesita y cuánto tarda.", m:"Hola, quiero orientación sobre reagrupación familiar en España." },
+      { t:"Arraigo", u:"/blog/cuanto-tarda-la-residencia-por-arraigo-social", d:"Orientación sobre las vías de arraigo y qué necesitas acreditar en cada una.", m:"Hola, quiero orientación sobre el arraigo en España." },
+      { t:"Extranjería", u:"/abogados-extranjeria-madrid", d:"Orientación inicial honesta: si tu caso necesita un abogado colegiado en España, te lo decimos y te derivamos.", m:"Hola, quiero orientación sobre un trámite de extranjería en España." }
     ]
   };
   var cardsEl = document.getElementById("cards");
@@ -757,6 +757,7 @@
       return '<article class="card" style="transition-delay:' + (i * 0.09) + 's">' +
         '<div class="num">0' + (i + 1) + '</div>' +
         '<h3>' + c.t + '</h3><p>' + c.d + '</p>' +
+        '<a href="' + c.u + '">Leer la guía <span class="arr" aria-hidden="true">&rarr;</span></a>' +
         '<a href="' + WA + encodeURIComponent(c.m) + '" target="_blank" rel="noopener">' + waIcon +
         'Preguntar por WhatsApp <span class="arr" aria-hidden="true">&rarr;</span></a></article>';
     }).join("");
